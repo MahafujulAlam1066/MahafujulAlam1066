@@ -4,7 +4,7 @@
 </p>
 
 <!-- Short Intro -->
-<h3 align="center">💻 6th Semester Student | Premier University</h3>
+<h3 align="center">💻 7th Semester Student | Premier University</h3>
 <p align="center">
 🎓 Passionate about Web Development, Databases, Python, and Networking.<br>
 🚀 Constantly improving my skills through academic projects & self-learning.
@@ -13,11 +13,10 @@
 ---
 
 ## 🧑‍💻 About Me
-- 🎓 Currently in **6th Semester** at *Premier University*.
-- 🌱 Improving my skills in **Laravel**, **MySQL**, and **Python OOP**.
-- 📡 Have knowledge of **Networking** (Cisco Packet Tracer).
-- 🔍 Exploring **full-stack development** and system design.
-- ⚡ Fun fact: I believe “debugging is like being a detective in a crime movie” 🕵️‍♂️
+- 🎓 Currently in **7th Semester** at *Premier University*.
+- 🌱 Improving my skills in  **MySQL**, and **Python OOP**.
+
+
 
 ---
 
@@ -44,8 +43,7 @@
 ## 🚀 Projects
 - **My Resume** – HTML, CSS, JSON  
 - **Banking Management System** – MySQL  
-- **Automated Payroll System** *(Running)* – Laravel  
-- **IoT Based Hospital Management System** *(Running)* – Cisco Packet Tracer  
+- **IoT Based Hospital Management System** – Cisco Packet Tracer  
 
 ---
 
