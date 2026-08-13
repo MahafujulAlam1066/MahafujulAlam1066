@@ -1,65 +1,56 @@
-<!-- Banner -->
+<!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:0072ff&height=200&section=header&text=Hi,%20I'm%20Mahafujul%20Alam%20👋&fontSize=40&fontColor=ffffff" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:0072ff&height=180&section=header&text=Hi,%20I'm%20Mahafujul%20Alam%20👋&fontSize=38&fontColor=ffffff" />
 </p>
 
-<!-- Profile -->
-<h3 align="center">🎓 CS (8th Semester) | 🎨 UI/UX Designer</h3>
+<p align="center">
+  🎓 CSE Student · 8th Semester &nbsp;|&nbsp; 🎨 UI/UX Designer
+</p>
 
 ---
 
-## 🛠️ Skills & Tools
+## 🛠️ Skills
 
-**Design:**
-
+**Design**  
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![UI/UX](https://img.shields.io/badge/UI%2FUX-Design-8A2BE2?style=flat-square)
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
+![UI/UX](https://img.shields.io/badge/UI%2FUX-Design-8A2BE2?style=flat-square)
 
-**Languages:**
-
+**Development**  
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-
-**Frameworks & Libraries:**
-
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 
-**Databases:**
-
+**Database & Networking**  
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-**Networking:**
-
-![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
 
 ---
 
 ## 🚀 Projects
 
-- **My Resume** – HTML, CSS, JSON
-- **Banking Management System** – MySQL
-- **IoT Based Hospital Network** – Cisco Packet Tracer
+- **My Resume** — HTML · CSS · JSON
+- **Banking Management System** — MySQL
+- **IoT-Based Hospital Network** — Cisco Packet Tracer
 
 ---
 
-## 📫 Contact Me
+## 📫 Connect
 
 <p align="center">
   <a href="mailto:yourname@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://github.com/YOUR_USERNAME_HERE">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=flat-square&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
   </a>
 </p>
 
-<!-- Footer -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0072ff,100:00c6ff&height=100&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0072ff,100:00c6ff&height=80&section=footer"/>
 </p>
